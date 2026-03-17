@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>모바일 웹 포트폴리오</title>
+    <style>
+        /* 기본 스타일 초기화 */
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { 
+            font-family: 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif; 
+            line-height: 1.6; 
+            color: #333; 
+            background-color: #f4f4f4;
+        }
+
+        /* 헤더 스타일 */
+        header {
+            background: #2c3e50;
+            color: white;
+            padding: 1rem;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        /* 공통 섹션 스타일 */
+        section {
+            padding: 40px 20px;
+            margin-bottom: 10px;
+            background: white;
+        }
+        h2 {
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+            color: #2c3e50;
+        }
+
+        /* 1. 컴퓨터 보안 소개 */
+        #security { background-color: #ebf5fb; }
+
+        /* 2. 수업 정보 (리스트 스타일) */
+        .info-list { list-style: none; }
+        .info-list li {
+            padding: 10px 0;
+            border-bottom: 1px dotted #ccc;
+        }
+        .info-list b { color: #e67e22; }
+
+        /* 3. 갤러리 (그리드 레이아웃) */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+            gap: 10px;
+        }
+        .gallery-item {
+            background: #eee;
+            aspect-ratio: 1 / 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 8px;
+            font-size: 0.8rem;
+            color: #777;
+        }
+
+        /* 4. 연락처 및 저작권 */
+        footer {
+            background: #333;
+            color: white;
+            padding: 30px 20px;
+            text-align: center;
+        }
+        .contact-info { margin-bottom: 15px; font-size: 0.9rem; }
+        .copyright { font-size: 0.8rem; opacity: 0.7; }
+
+        /* 모바일 최적화 버튼 */
+        .btn-contact {
+            display: inline-block;
+            background: #3498db;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 25px;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>My Mobile Web</h1>
+    </header>
+
+    <section id="security">
+        <h2>🛡️ 컴퓨터 보안 소개</h2>
+        <p>컴퓨터 보안은 정보 자산을 불법적인 접근, 수정, 유출로부터 보호하는 기술입니다. 현대 사회에서는 개인정보 보호뿐만 아니라 시스템의 가용성을 유지하는 것이 핵심입니다.</p>
+    </section>
+
+    <section id="class-info">
+        <h2>📚 내 수업 정보</h2>
+        <ul class="info-list">
+            <li><b>강의명:</b> 웹 프로그래밍 실습</li>
+            <li><b>강의실:</b> 정보공학관 302호</li>
+            <li><b>시간:</b> 매주 화요일 14:00 - 16:00</li>
+            <li><b>교수님:</b> 홍길동 교수님</li>
+        </ul>
+    </section>
+
+    <section id="gallery">
+        <h2>🖼️ 갤러리</h2>
+        <div class="gallery-grid">
+            <div class="gallery-item">이미지 준비중 1</div>
+            <div class="gallery-item">이미지 준비중 2</div>
+            <div class="gallery-item">이미지 준비중 3</div>
+            <div class="gallery-item">이미지 준비중 4</div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="contact-info">
+            <h3>Contact Me</h3>
+            <p>이메일: user@example.com</p>
+            <a href="mailto:user@example.com" class="btn-contact">메일 보내기</a>
+        </div>
+        <hr style="margin: 20px 0; border: 0; border-top: 1px solid #555;">
+        <p class="copyright">
+            &copy; 2024 YourName. All rights reserved.
+        </p>
+    </footer>
+
+</body>
+</html>
